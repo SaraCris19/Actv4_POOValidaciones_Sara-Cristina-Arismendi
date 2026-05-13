@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISTEMA DE RESERVAS</title>
+      <link rel="stylesheet" href="../StyleEjer.css">
+</head>
+
+<body>
+    <form id="registroformulario3">
+        <label for="Nombre">Name:</label>
+        <input type="text" id="Nombre" name="Nombre" required><br><br>
+        <div id="nameError" style="color: red;"></div>
+
+        <label for="NumP">Numero de personas:</label>
+        <input type="number" id="NumP" name="NumP" required><br><br>
+        <div id="numberError" style="color: red;"></div>
+
+        <label for="Fecha">Fecha:</label>
+        <input type="date" id="Fecha" name="Fecha" required><br><br>
+        <div id="dateError" style="color: red;"></div>
+
+        <label for="Hora">Hora:</label>
+        <input type="time" id="Hora" name="Hora" required><br><br>
+        <div id="timeError" style="color: red;"></div>
+
+        <input type="submit" value="Submit">
+
+    </form>
+    <div id="Mensaje"></div>
+    <script src="Sistema.js"></script>
+</body>

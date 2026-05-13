@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORUMULARIO DE EMPLEADOS</title>
+     <link rel="stylesheet" href="../StyleEjer.css">
+</head>
+<body>
+    <h1>FORMULARIO DE EMPLEADOS</h1>
+    <form id ="registroformulario4">
+        <label for="Nombre">Nombre:</label>
+        <input type="text" id="Nombre" name="Nombre" required><br><br>
+        <div id="nameError" style="color: red;"></div>
+
+        <label for="cargo">Cargo:</label>
+        <input type="text" id="cargo" name="cargo" required><br><br>
+        <div id="cargoError" style="color: red;"></div>
+
+        <label for="Salario">Salario:</label>
+        <input type="number" id="Salario" name="Salario" required><br><br>
+        <div id="salarioError" style="color: red;"></div>
+
+        <label for="Hextra">Horas extras:</label>
+        <input type="number" id="Hextra" name="Hextra" required><br><br>
+        <div id="horasExtrasError" style="color: red;"></div>
+
+        <input type="submit" value="Submit">
+
+        <div id="Mensaje"></div>
+    </form>
+    
+</body>
+</html>

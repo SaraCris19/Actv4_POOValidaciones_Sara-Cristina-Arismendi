@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CAMBIO DE CONTRASEÑA</title>
+      <link rel="stylesheet" href="../StyleEjer.css">
+
+</head>
+<body>
+    <h1>CAMBIO DE CONTRASEÑA</h1>
+    <form id="registroformulario6">
+        <label for="Actual">Contraseña actual:</label>
+        <input type="password" id="Actual" name="Actual" required><br><br>
+        <div id="actualError" style="color: red;"></div>
+
+        <label for="Nueva">Nueva contraseña:</label>
+        <input type="password" id="Nueva" name="Nueva" required><br><br>
+        <div id="nuevaError" style="color: red;"></div>
+
+        <label for="Confirmar">Confirmar contraseña:</label>
+        <input type="password" id="Confirmar" name="Confirmar" required><br><br>
+        <div id="confirmarError" style="color: red;"></div>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <div id="Mensaje" style="margin-top: 20px; font-weight: bold;"></div>
+
+    <script src="Contraseña.js"></script>
+</body>
+</html>

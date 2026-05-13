@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> FORMULARIO MÉDICO</title>
+    <link rel="stylesheet" href="../StyleEjer.css">
+</head>
+<body>
+    <h1>FORMULARIO MÉDICO</h1>
+    <form id="registroformulario8">
+        <label for="Nombre">Nombre:</label>
+        <input type="text" id="Nombre" name="Nombre" required><br><br>
+        <div id="nombreError" style="color: red;"></div>
+
+        <label for="Edad">Edad:</label>
+        <input type="number" id="Edad" name="Edad" required><br><br>
+        <div id="edadError" style="color: red;"></div>
+
+        <label for="Peso">Peso (kg):</label>
+        <input type="nsumber" id="Peso" name="Peso" step="0.1" required><br><br>
+        <div id="pesoError" style="color: red;"></div>
+
+        <label for="Estatura">Estatura (m):</label>
+        <input type="number" id="Estatura" name="Estatura" step="0.01" required><br><br>
+        <div id="estaturaError" style="color: red;"></div>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <div id="Mensaje" style="margin-top: 20px; font-weight: bold;"></div>
+
+    <script src="Medico.js"></script>
+</body>
+</html>
